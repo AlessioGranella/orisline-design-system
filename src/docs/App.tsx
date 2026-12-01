@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Logo } from '../components/Logo';
 import { Inizio } from './sections/Inizio';
+import { Voce, Architettura } from './sections/Voce';
 import { Marchio, Costruzione, Versioni } from './sections/Marchio';
 import { IconaFavicon } from './sections/IconaFavicon';
 import { Colore } from './sections/Colore';
@@ -11,7 +12,11 @@ import { Applicazioni } from './sections/Applicazioni';
 import { Download } from './sections/Download';
 
 const NAV = [
-  { gruppo: 'Partire da qui', voci: [{ id: 'inizio', label: 'Chi è OrisLine', el: <Inizio /> }] },
+  { gruppo: 'Partire da qui', voci: [
+      { id: 'inizio', label: 'Chi è OrisLine', el: <Inizio /> },
+      { id: 'architettura', label: 'Architettura di marca', el: <Architettura /> },
+      { id: 'voce', label: 'Voce e messaggi', el: <Voce /> },
+  ]},
   { gruppo: 'Marchio', voci: [
       { id: 'marchio', label: 'Simbolo e logotipo', el: <Marchio /> },
       { id: 'costruzione', label: 'Costruzione e rispetto', el: <Costruzione /> },

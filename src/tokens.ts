@@ -78,3 +78,33 @@ export const identita = {
   cambiare: 'Un aspetto più moderno; da «gestionale» a partner; persone vere al posto delle illustrazioni.',
   evitare: 'Uno stile hi-tech freddo, troppa complessità, la pretesa di accontentare tutti.',
 } as const;
+
+/** Messaging framework v1 (00. Materiali/OrisLine_ Messaging framework .pdf). Documento interno: punti [DA VALIDARE]. */
+export const messaggi = {
+  promessa: 'Il gestionale che fa funzionare lo studio, così tu puoi dedicarti ai pazienti e alla crescita.',
+  pilastri: [
+    { n: '01', nome: 'Controllo', titolo: 'Sai come va lo studio e dove intervenire', testo: 'Produzione, incassi, preventivi accettati, compensi: decidi con i numeri, non a sensazione.' },
+    { n: '02', nome: 'Un unico flusso', titolo: 'Dal primo contatto al laboratorio', testo: 'Agenda, cartella, fatture, adempimenti e laboratorio nello stesso processo, senza passaggi persi.' },
+    { n: '03', nome: 'Senza rischi', titolo: 'Cambiare con un partner solido e vicino', testo: 'Migrazione pianificata insieme, team formato, persone in Italia dal 1995.' },
+  ],
+  personalita: "Esperto, concreto, vicino. Parliamo come un collega che conosce lo studio dall'interno, non come un'azienda di software.",
+  principi: [
+    ['Concreto', '«Promemoria via WhatsApp il giorno prima della visita.»', '«Comunicazione smart e innovativa con i pazienti.»'],
+    ['Dalla parte dello studio', 'Partire dalla giornata reale: telefonate, 730, poltrone, collaboratori.', 'Partire dalle funzioni o dai nomi dei moduli.'],
+    ['Onesto', 'Dire su quale variante e in quale piano è disponibile una funzione.', 'Promettere «tutto», «sempre», «in un clic».'],
+    ['Rassicurante senza enfasi', '«Pianifichiamo insieme il passaggio.»', '«Migrazione senza alcun rischio garantita al 100%.»'],
+    ['Semplice', 'Frasi brevi, parole dei clienti: fattura, invio spese 730, richiami, prime visite.', 'Gergo tecnico: IaaS, SQL, client-server, workflow.'],
+  ] as [string, string, string][],
+  paroleSi: ['studio', 'team', 'poltrona', 'pazienti', 'controllo', 'numeri dello studio', 'passaggio', 'accompagnare', 'in regola', 'integrato', 'guidato'],
+  paroleNo: ['semplifica', 'ottimizza', 'potenzia', 'smart', 'in pochi clic', 'rivoluzionario', 'innovativo', 'all-in-one', 'tutto ciò che serve', 'AI come titolo'],
+  cta: { primaria: 'Prenota una demo', consulenziale: 'Parliamo del tuo studio' },
+} as const;
+
+/** Brand architecture: modello a sub-brand (proposta). */
+export const architettura = {
+  famiglie: [
+    { nome: 'OrisDent', per: 'Per lo studio dentistico', varianti: ['Q · installato', 'Air · in cloud'] },
+    { nome: 'OrisLab', per: 'Per il laboratorio odontotecnico', varianti: ['Q · installato', 'Air · in cloud'] },
+  ],
+  servizi: ['OrisPaperLess', 'Online Booking', 'OrisCommunication', 'dentIA', 'MyEduco', 'OrisCeph Q', 'My.Doc', 'MyLab', 'OrisSafe'],
+} as const;
