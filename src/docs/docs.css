@@ -132,3 +132,7 @@
 .dx-mock { border-radius: var(--ol-radius-lg); overflow: hidden; border: 1px solid var(--ol-border); }
 .dx-griglia--3 { grid-template-columns: repeat(3, 1fr); }
 @container (max-width: 700px) { .dx-griglia--3, .dx-valori { grid-template-columns: 1fr; } }
+/* iconografia */
+.dx-icone { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: var(--ol-space-2); margin-bottom: var(--ol-space-8); }
+.dx-icona { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 22px 8px 14px; border: 0; border-radius: var(--ol-radius-md); background: var(--ol-nebbia); font: inherit; font-size: 13px; color: var(--ol-ardesia); cursor: pointer; }
+.dx-icona:hover { background: var(--ol-blu-50); color: var(--ol-notte); }

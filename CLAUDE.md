@@ -1,14 +1,14 @@
 # Istruzioni per Claude Code — OrisLine Design System
 
 Design system di **OrisLine** (gestionali per studi dentistici, dal 1995). Cliente personale di Alessio Granella
-(Visual & Brand). Manuale: `../DESIGN.md`. ◆ = file ufficiale del logo (`01_Orisline/LOGO/`), ◈ = brand book v0.2
+(Visual & Brand). Manuale: `../DESIGN.md`. ◆ = file ufficiale del logo (`01_Orisline/LOGO/`), ◈ = brand book v0.3
 (`../Brandbook/`). Il resto è derivato.
 
 ## Fonte di verità
 - Token: `src/styles/colors_and_type.css` (prefisso `--ol-*`). Specchio in `src/tokens.ts`: allinearli a mano.
 - Marchio: `src/marchio.ts` (tracciati, generato da `scripts/marchio.py`). Geometria = file ufficiale.
 - Componenti: `src/styles/components.css` (prefisso `ol-`) + `src/components/`.
-- Asset: `public/brand/` (loghi copiati da `../Logo OrisLine/`, favicon e foto da `../Brandbook/`).
+- Asset: `public/brand/` (loghi copiati da `../Logo OrisLine/`, favicon e foto da `../Brandbook/`, fotografia/illustrazione/icone del cap. 08).
   Gli zip li genera `scripts/pacchetti.sh` (pre dev/build): non vanno in repo.
 
 ## Regole non negoziabili

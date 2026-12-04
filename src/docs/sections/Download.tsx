@@ -17,7 +17,9 @@ export function Download() {
             <td><a href={asset('brand/zip/orisline-favicon.zip')} download>ZIP</a></td></tr>
           <tr><td><strong>Prompt</strong></td><td>Light, Regular, Medium, SemiBold. Licenza OFL.</td>
             <td><a href={asset('brand/zip/orisline-font.zip')} download>ZIP</a> · <a href={asset('brand/font/OFL-Prompt.txt')} download>licenza</a></td></tr>
-          <tr><td><strong>Brand book</strong></td><td>PDF 16:9, versione 0.2.</td><td><a href={asset('brand/OrisLine_Brandbook_v0.2.pdf')} download>PDF</a></td></tr>
+          <tr><td><strong>Icone</strong></td><td>34 icone a tratto del sito, SVG (griglia 24, accento giallo).</td>
+            <td><a href={asset('brand/zip/orisline-icone.zip')} download>ZIP</a></td></tr>
+          <tr><td><strong>Brand book</strong></td><td>PDF 16:9, versione 0.3.</td><td><a href={asset('brand/OrisLine_Brandbook_v0.3.pdf')} download>PDF</a></td></tr>
         </tbody>
       </table>
       <p className="ol-small">

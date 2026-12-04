@@ -1,6 +1,6 @@
 /**
  * Specchio JS dei token di src/styles/colors_and_type.css.
- * Vanno tenuti allineati a mano. ◆ = file ufficiale del logo, ◈ = brand book v0.2.
+ * Vanno tenuti allineati a mano. ◆ = file ufficiale del logo, ◈ = brand book v0.3.
  */
 
 /** ◆ I tre colori del marchio + i neutri di supporto ◈. */

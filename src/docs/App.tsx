@@ -7,6 +7,7 @@ import { IconaFavicon } from './sections/IconaFavicon';
 import { Colore } from './sections/Colore';
 import { Tipografia } from './sections/Tipografia';
 import { Elementi } from './sections/Elementi';
+import { Immagini } from './sections/Immagini';
 import { Componenti } from './sections/Componenti';
 import { Applicazioni } from './sections/Applicazioni';
 import { Download } from './sections/Download';
@@ -27,6 +28,7 @@ const NAV = [
       { id: 'colore', label: 'Colore', el: <Colore /> },
       { id: 'tipografia', label: 'Tipografia', el: <Tipografia /> },
       { id: 'elementi', label: 'Elementi grafici', el: <Elementi /> },
+      { id: 'immagini', label: 'Fotografia, icone e illustrazione', el: <Immagini /> },
   ]},
   { gruppo: 'Costruire', voci: [
       { id: 'componenti', label: 'Componenti', el: <Componenti /> },
@@ -68,7 +70,7 @@ export function App() {
           </div>
         ))}
         <p className="dx-nav__nota">
-          Alessio Granella · dicembre 2026<br />◆ file ufficiale del logo · ◈ brand book v0.2 · il resto è derivato
+          Alessio Granella · dicembre 2026<br />◆ file ufficiale del logo · ◈ brand book v0.3 · il resto è derivato
         </p>
       </nav>
       <main className="dx-main">{corrente.el}</main>
