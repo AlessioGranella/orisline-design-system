@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react';
+import { useT } from './lingua';
 
 export type Immagine = { src: string; didascalia: string };
 
 /** Griglia di immagini ingrandibili. `foto` riempie la tessera invece di contenere. */
 export function GrigliaImmagini({ voci, foto = false }: { voci: Immagine[]; foto?: boolean }) {
   const [aperta, setAperta] = useState<Immagine | null>(null);
+  const t = useT();
   useEffect(() => {
     const esc = (e: KeyboardEvent) => e.key === 'Escape' && setAperta(null);
     window.addEventListener('keydown', esc);
@@ -15,7 +17,7 @@ export function GrigliaImmagini({ voci, foto = false }: { voci: Immagine[]; foto
       <div className="dx-galleria">
         {voci.map(v => (
           <figure className={`dx-gal${foto ? ' dx-gal--foto' : ''}`} key={v.src}>
-            <button type="button" onClick={() => setAperta(v)} aria-label={`Ingrandisci: ${v.didascalia}`}>
+            <button type="button" onClick={() => setAperta(v)} aria-label={`${t('Ingrandisci', 'Enlarge')}: ${v.didascalia}`}>
               <img src={v.src} alt={v.didascalia} loading="lazy" />
             </button>
             <figcaption>{v.didascalia}</figcaption>
