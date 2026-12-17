@@ -25,4 +25,7 @@ Design system di **OrisLine** (gestionali per studi dentistici, dal 1995). Clien
   `../Brandbook/scripts/build.py` (rigenera brand book e kit loghi) e ricopiare i loghi in `public/brand/loghi/`.
 - **Testo su fasce piene**: regola esplicita `.ol-fascia--notte p {…}`, la regola globale su `p` vince sull'ereditarietà.
 - **Path degli asset** sempre via `asset()` in `src/asset.ts`.
+- **Due lingue (IT/EN)** nella pagina docs: switch nella barra laterale, `?lang=en` nell'URL. Ogni testo si scrive
+  come `t('italiano', 'english')` (`useT()` in `src/docs/lingua.tsx`); i dati italiani di `tokens.ts` hanno lo specchio
+  inglese in `src/docs/en.ts`, da aggiornare insieme. Componenti, prop e token restano in italiano.
 - Le foto in `public/brand/foto/` sono mockup AI della presentazione, non foto reali OrisLine.

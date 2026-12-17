@@ -25,7 +25,7 @@ export function Inizio() {
         <div className="dx-note">
           {t(
             <p>
-              Questo design system traduce in codice il marchio approvato e il <strong>brand book v0.3</strong>
+              Questo design system traduce in codice il marchio approvato e il <strong>brand book v0.3</strong>{' '}
               (<code>01. Brand/Brandbook/</code>). I valori ◆ vengono dal file ufficiale del logo e non si toccano; ◈ dal
               brand book; il resto è derivato e va confermato con l'uso.
             </p>,
